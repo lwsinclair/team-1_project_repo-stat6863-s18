@@ -1,0 +1,54 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA players_stats_data_raw
+
+NOTE: Processing inline DATALINES (55 lines)
+
+NOTE: Read 55 rows from DATALINES.
+NOTE: Wrote players_stats_data_raw (55 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA players_stats_data_raw_1516
+
+NOTE: Processing inline DATALINES (55 lines)
+
+NOTE: Read 55 rows from DATALINES.
+NOTE: Wrote players_stats_data_raw_1516 (55 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA player_anthro
+
+NOTE: Processing inline DATALINES (55 lines)
+
+NOTE: Read 55 rows from DATALINES.
+NOTE: Wrote player_anthro (55 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Table ps_union created.
+NOTE: Table masterfile_raw created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=masterfile_raw
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 100 rows from masterfile_raw.
+NOTE: Wrote masterfile (100 rows, 21 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Plot illustrating the NBA players with the beast Field Goal Percentage during the 2014-15 and 2015-16 season.
+NOTE: Option FOOTNOTE1 changed to The plot shows that Dwight Howard, and to a lesser extent Marcin Gortat, by far has the best shooting percentage from the two seasons based on players who averaged more than 10 shots per game.  The following 8 players in the top ten list are closely bunched together..
+NOTE: PROC SORT data=masterfile
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 100 rows from masterfile.
+NOTE: Wrote FG_PCT_COMPARE (31 rows, 21 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SGPLOT data=FG_PCT_COMPARE
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

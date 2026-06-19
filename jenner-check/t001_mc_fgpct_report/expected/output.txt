@@ -1,0 +1,37 @@
+Question: How do the NBA players overall shooting percentage for the 2014-15 season compare with the players with the overall shooting percentages for the 2015-16 season?
+Table displaying the top ten NBA players with the highest shooting performance during the 2014-15 and 2015-16 NBA season
+
+Name                                      Year      Field Goal Percentage
+Anthony Davis                             2014      53.5                 
+Derrick Favors                            2014      52.5                 
+Greg Monroe                               2015      52.2                 
+Andre Drummond                            2015      52.1                 
+Enes Kanter                               2014      51.9                 
+Derrick Favors                            2015      51.5                 
+Andre Drummond                            2014      51.4                 
+Greg Monroe                               2014      49.6                 
+Anthony Davis                             2015      49.3                 
+Chandler Parsons                          2015      49.2                 
+Draymond Green                            2015      49                   
+Gary Harris                               2015      46.9                 
+DeMarcus Cousins                          2014      46.7                 
+Chandler Parsons                          2014      46.2                 
+Jimmy Butler                              2014      46.2                 
+Eric Bledsoe                              2015      45.3                 
+DeMarcus Cousins                          2015      45.1                 
+Bradley Beal                              2015      44.9                 
+Eric Bledsoe                              2014      44.7                 
+Avery Bradley                             2015      44.7                 
+Gordon Hayward                            2014      44.5                 
+Ben McLemore                              2014      43.7                 
+Damian Lillard                            2014      43.4                 
+Gordon Hayward                            2015      43.3                 
+Avery Bradley                             2014      42.8                 
+Bradley Beal                              2014      42.7                 
+Brandon Knight                            2014      42.2                 
+Damian Lillard                            2015      41.9                 
+Brandon Knight                            2015      41.5                 
+Alec Burks                                2015      41                   
+Alec Burks                                2014      40.3
+
+We can see from the table that five of the six highest shooting players from the two seasons are from the 2014-15 season, followed by four shooting performances from the 2015-16 season.  It shows that the top performers in this category declined between the two seasons.

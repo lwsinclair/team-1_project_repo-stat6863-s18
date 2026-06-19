@@ -1,0 +1,26 @@
+                          Table of the regression model and several plots corresponding to it                           
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: REB                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       130.52512     65.26256      8.45    0.0004
+Error                  97       749.59678      7.72780                    
+Corrected Total        99       880.12190                                 
+
+Root MSE           2.77989    R-Square            0.1483
+Dependent Mean       4.44100    Adj R-Sq            0.1307
+Coeff Var         62.59609
+
+                        Parameter Estimates                         
+
+Variable            DF  Estimate  Standard Error   t Value  Pr > |t|
+------------  --------  --------  --------------  --------  --------
+Intercept            1   0.69338         1.55419      0.45    0.6565
+height_shoes         1   0.03096         0.01343      2.31    0.0232
+weight               1  -0.00530         0.01406     -0.38    0.7069
+
+
+Looking at the model, we can see that the p-value for the model is very small, indicating that there is a corrleation.

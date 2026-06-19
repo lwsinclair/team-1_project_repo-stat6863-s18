@@ -1,0 +1,7 @@
+                            Question: Which kind of guard scores more 3 pointers, SG or PG?                             
+
+Position  Average 3 Points Made
+SG        0.88    
+PG        1.17
+
+Between pure Point Guard (PG) and Shooting Guard (SG) positions, Point Guards score more 3 pointers on average.

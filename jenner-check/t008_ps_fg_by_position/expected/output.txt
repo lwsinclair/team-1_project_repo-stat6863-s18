@@ -1,0 +1,16 @@
+                Research Question: Which position is the most important for higher points made in 2014?                 
+
+           Name  year  POS  avg_player_FG
+---------------  ----  ---  -------------
+   Aaron Gordon  2014   PF           44.7
+   Aaron Gordon  2015   PF           47.3
+  Adreian Payne  2014   PF           41.4
+  Adreian Payne  2015   PF           36.6
+Al-Farouq Aminu  2014   SF           41.2
+Al-Farouq Aminu  2015   SF           41.6
+     Alec Burks  2014   SG           40.3
+     Alec Burks  2015   SG           41.0
+       Alex Len  2014    C           50.7
+       Alex Len  2015    C           42.3
+
+On average in 2014, positions center (C), power forward (PF), and it's different combinations, have the highest average points per game percentage.

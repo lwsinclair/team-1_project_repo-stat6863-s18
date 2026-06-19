@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-19T09:43:37.047612Z",
+  "_captured_run_id": "r_019edf43aa5271108e3dc8bcc38f7181",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table ps_union created.",
+    "NOTE: PROC SQL statement used.",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: ODS plot written: freq_reb_rank.spec.json",
+    "NOTE: ODS plot written: freq_dreb_rank.spec.json"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

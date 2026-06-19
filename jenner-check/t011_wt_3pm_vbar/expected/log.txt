@@ -1,0 +1,48 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA players_stats_data_raw
+
+NOTE: Processing inline DATALINES (55 lines)
+
+NOTE: Read 55 rows from DATALINES.
+NOTE: Wrote players_stats_data_raw (55 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA players_stats_data_raw_1516
+
+NOTE: Processing inline DATALINES (55 lines)
+
+NOTE: Read 55 rows from DATALINES.
+NOTE: Wrote players_stats_data_raw_1516 (55 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA player_anthro
+
+NOTE: Processing inline DATALINES (55 lines)
+
+NOTE: Read 55 rows from DATALINES.
+NOTE: Wrote player_anthro (55 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Table ps_union created.
+NOTE: Table masterfile_raw created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=masterfile_raw
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 100 rows from masterfile_raw.
+NOTE: Wrote masterfile (100 rows, 21 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Question: Which kind of guard scores more 3 pointers, SG or PG?.
+NOTE: Option FOOTNOTE2 changed to When you get hybrid players that play multiple positions, this conclusion changes. There are players who can play multiple positions and score plenty of 3 pointers..
+NOTE: PROC SGPLOT data=work.masterfile
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

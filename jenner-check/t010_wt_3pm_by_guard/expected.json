@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-19T09:43:42.571084Z",
+  "_captured_run_id": "r_019edf43ca867a4098ea71487ad30023",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table ps_union created.",
+    "NOTE: PROC SQL statement used.",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC REPORT output 2 observations with 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

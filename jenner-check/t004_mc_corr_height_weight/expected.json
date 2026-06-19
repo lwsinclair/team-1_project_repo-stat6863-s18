@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-19T09:43:23.960715Z",
+  "_captured_run_id": "r_019edf43773e7432810fa4746b33a718",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table ps_union created.",
+    "NOTE: PROC SQL statement used.",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: ODS plot written: corr_heatmap.spec.json",
+    "NOTE: PROC CORR ODS Graphics generated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

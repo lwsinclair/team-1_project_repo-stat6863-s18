@@ -1,0 +1,10 @@
+{
+  "bundle": "t007_ps_means_rebound_quartiles",
+  "source_file": "STAT6863-01_s18-team-1_data_analysis_by_PS.sas",
+  "source_blob_sha": "26ce07b578e7ba02b5f68b357587e5a5588f28cf",
+  "source_prep_file": "STAT6863-01_s18-team-1_data_preparation.sas",
+  "source_prep_blob_sha": "3b250d3753c377378ae6a1e3fb247d7041946220",
+  "source_commit": "526d4f724a13095386eb2523ea1f0d586f08ac2f",
+  "tier": "real_data_inlined",
+  "notes": "Real analysis block lifted verbatim from STAT6863-01_s18-team-1_data_analysis_by_PS.sas. autoexec rebuilds the team masterfile from a 55-player overlapping sample of the three project datasets, inlined as DATALINES and narrowed to the columns the analyses use, then runs the team own PROC SQL OUTER UNION CORR -> left join -> PROC SORT nodupkey. The network PROC HTTP load is replaced by inline data and the union is materialized before the join."
+}

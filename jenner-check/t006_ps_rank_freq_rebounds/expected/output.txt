@@ -1,0 +1,21 @@
+             Research Question: Are offense rebounds more important to teams than defense rebounds in 2015?             
+
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+REB_RANK    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                   8     17.78            8        17.78
+1                  13     28.89           21        46.67
+2                  11     24.44           32        71.11
+3                  13     28.89           45       100.00
+
+                                       Cumulative    Cumulative
+DREB_RANK    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+0                    8     17.78            8        17.78
+1                   13     28.89           21        46.67
+2                   10     22.22           31        68.89
+3                   14     31.11           45       100.00
+
+We can see the greatest variability in the top 2nd quartile of offensive rebounds.

@@ -1,0 +1,55 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA players_stats_data_raw
+
+NOTE: Processing inline DATALINES (55 lines)
+
+NOTE: Read 55 rows from DATALINES.
+NOTE: Wrote players_stats_data_raw (55 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA players_stats_data_raw_1516
+
+NOTE: Processing inline DATALINES (55 lines)
+
+NOTE: Read 55 rows from DATALINES.
+NOTE: Wrote players_stats_data_raw_1516 (55 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA player_anthro
+
+NOTE: Processing inline DATALINES (55 lines)
+
+NOTE: Read 55 rows from DATALINES.
+NOTE: Wrote player_anthro (55 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Table ps_union created.
+NOTE: Table masterfile_raw created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=masterfile_raw
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 100 rows from masterfile_raw.
+NOTE: Wrote masterfile (100 rows, 21 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Research Question: Are offense rebounds more important to teams than defense rebounds in 2015?.
+NOTE: Option FOOTNOTE3 changed to Based on the rank chart, we can see that players in the highest offensive rebound quartile have higher number of defensive rebounds. Thus, ranking offensive rebound more important than defensive rebounds..
+NOTE: PROC RANK data=masterfile out=Some("masterfile_rank1") groups=4
+
+
+NOTE: Read 100 rows from /tmp/work/work/c672c48d-5f96-481f-86d4-4848c7696dc4/masterfile.avro.
+NOTE: Wrote /tmp/work/work/c672c48d-5f96-481f-86d4-4848c7696dc4/masterfile_rank1.avro (100 rows, 23 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

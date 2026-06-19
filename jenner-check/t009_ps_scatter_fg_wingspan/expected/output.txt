@@ -1,0 +1,4 @@
+                         Plot illustrating the negative correlation between FG_PCT and WINGSPAN                         
+
+
+The scatterplot shows a slight decrease in FG_PCT as WINGSPAN increases.
